@@ -1,0 +1,42 @@
+{
+  "group": "raw_rice_pie",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "flavourfull:rice"
+    },
+    "1": {
+      "item": "flavourfull:rice"
+    },
+    "2": {
+      "item": "flavourfull:rice"
+    },
+    "3": {
+      "item": "flavourfull:onion"
+    },
+    "4": {
+      "item": "minecraft:egg"
+    },
+    "5": {
+      "item": "flavourfull:onion"
+    },
+    "6": {
+      "item": "flavourfull:rice"
+    },
+    "7": {
+      "item": "flavourfull:rice"
+    },
+    "8": {
+      "item": "flavourfull:rice"
+    }
+  },
+  "result": {
+    "item": "flavourfull:raw_rice_pie",
+    "count": 1
+  }
+}

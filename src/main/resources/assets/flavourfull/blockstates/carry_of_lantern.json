@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "flavourfull:block/carry_of_lantern"
+    },
+    "facing=east": {
+      "model": "flavourfull:block/carry_of_lantern",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "flavourfull:block/carry_of_lantern",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "flavourfull:block/carry_of_lantern",
+      "y": 270
+    }
+  }
+}

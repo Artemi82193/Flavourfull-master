@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:coarse_dirt",
+    "minecraft:rooted_dirt",
+    "minecraft:grass_block",
+    "minecraft:moss_block",
+    "minecraft:dirt",
+    "minecraft:podzol"
+  ]
+}

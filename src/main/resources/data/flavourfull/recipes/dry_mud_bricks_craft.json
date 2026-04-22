@@ -1,0 +1,26 @@
+{
+  "group": "dry_mud_bricks",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "01",
+    "23"
+  ],
+  "key": {
+    "0": {
+      "item": "flavourfull:dry_mud"
+    },
+    "1": {
+      "item": "flavourfull:dry_mud"
+    },
+    "2": {
+      "item": "flavourfull:dry_mud"
+    },
+    "3": {
+      "item": "flavourfull:dry_mud"
+    }
+  },
+  "result": {
+    "item": "flavourfull:dry_mud_bricks",
+    "count": 4
+  }
+}

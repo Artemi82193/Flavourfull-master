@@ -1,0 +1,33 @@
+{
+  "group": "cinnamon_stairs",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0  ",
+    "34 ",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "flavourfull:cinnamon_planks"
+    },
+    "3": {
+      "item": "flavourfull:cinnamon_planks"
+    },
+    "4": {
+      "item": "flavourfull:cinnamon_planks"
+    },
+    "6": {
+      "item": "flavourfull:cinnamon_planks"
+    },
+    "7": {
+      "item": "flavourfull:cinnamon_planks"
+    },
+    "8": {
+      "item": "flavourfull:cinnamon_planks"
+    }
+  },
+  "result": {
+    "item": "flavourfull:cinnamon_stairs",
+    "count": 4
+  }
+}

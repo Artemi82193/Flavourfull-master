@@ -1,0 +1,16 @@
+{
+  "group": "wolffir_button",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0"
+  ],
+  "key": {
+    "0": {
+      "item": "flavourfull:wolffir_planks"
+    }
+  },
+  "result": {
+    "item": "flavourfull:wolffir_button",
+    "count": 1
+  }
+}

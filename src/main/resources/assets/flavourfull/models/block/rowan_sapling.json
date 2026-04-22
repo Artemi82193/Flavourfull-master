@@ -1,0 +1,7 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "flavourfull:blocks/rovan_sapling",
+    "particle": "flavourfull:blocks/rovan_sapling"
+  }
+}

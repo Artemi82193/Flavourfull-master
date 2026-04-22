@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "flavourfull:weird_sandwich"
+    },
+    "title": {
+      "translate": "advancements.at_least_not_shaggys_sandwich.title"
+    },
+    "description": {
+      "translate": "advancements.at_least_not_shaggys_sandwich.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "at_least_not_shaggys_sandwich": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "flavourfull:weird_sandwich"
+          ]
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 20
+  },
+  "parent": "flavourfull:heat_that_hatred"
+}

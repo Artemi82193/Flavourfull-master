@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:fern",
+    "minecraft:grass",
+    "minecraft:tall_grass",
+    "minecraft:cave_air",
+    "minecraft:void_air",
+    "minecraft:air",
+    "flavourfull:wild_onion",
+    "minecraft:dead_bush",
+    "minecraft:dandelion",
+    "minecraft:poppy",
+    "minecraft:large_fern"
+  ]
+}

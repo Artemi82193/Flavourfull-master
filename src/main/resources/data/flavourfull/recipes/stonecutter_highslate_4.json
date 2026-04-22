@@ -1,0 +1,9 @@
+{
+  "group": "polished_highslate",
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "flavourfull:highslate"
+  },
+  "result": "flavourfull:polished_highslate_bricks_stairs"
+}

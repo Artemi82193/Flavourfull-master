@@ -1,0 +1,32 @@
+{
+  "group": "rowan_trapdoor",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345"
+  ],
+  "key": {
+    "0": {
+      "item": "flavourfull:rowan_planks"
+    },
+    "1": {
+      "item": "flavourfull:rowan_planks"
+    },
+    "2": {
+      "item": "flavourfull:rowan_planks"
+    },
+    "3": {
+      "item": "flavourfull:rowan_planks"
+    },
+    "4": {
+      "item": "flavourfull:rowan_planks"
+    },
+    "5": {
+      "item": "flavourfull:rowan_planks"
+    }
+  },
+  "result": {
+    "item": "flavourfull:rowan_trapdoor",
+    "count": 3
+  }
+}

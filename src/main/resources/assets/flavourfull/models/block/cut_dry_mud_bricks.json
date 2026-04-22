@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "flavourfull:blocks/cut_mud_bricks",
+    "up": "flavourfull:blocks/cut_mud_bricks",
+    "north": "flavourfull:blocks/cut_mud_bricks",
+    "east": "flavourfull:blocks/cut_mud_bricks",
+    "south": "flavourfull:blocks/cut_mud_bricks",
+    "west": "flavourfull:blocks/cut_mud_bricks",
+    "particle": "flavourfull:blocks/cut_mud_bricks"
+  }
+}

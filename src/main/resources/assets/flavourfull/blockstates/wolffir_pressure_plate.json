@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "flavourfull:block/wolffir_pressure_plate"
+    },
+    "powered=true": {
+      "model": "flavourfull:block/wolffir_pressure_plate_down"
+    }
+  }
+}

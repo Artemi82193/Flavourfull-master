@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "flavourfull:blocks/highslate",
+    "up": "flavourfull:blocks/highslate",
+    "north": "flavourfull:blocks/highslate",
+    "east": "flavourfull:blocks/highslate",
+    "south": "flavourfull:blocks/highslate",
+    "west": "flavourfull:blocks/highslate",
+    "particle": "flavourfull:blocks/highslate"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "experience": 1,
+  "cookingtime": 600,
+  "ingredient": {
+    "item": "flavourfull:corn_seeds"
+  },
+  "result": {
+    "item": "flavourfull:popcorn"
+  }
+}

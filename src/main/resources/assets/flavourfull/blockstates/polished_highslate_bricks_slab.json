@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "flavourfull:block/polished_highslate_bricks_slab"
+    },
+    "type=top": {
+      "model": "flavourfull:block/polished_highslate_bricks_slab_top"
+    },
+    "type=double": {
+      "model": "flavourfull:block/polished_highslate_bricks_slab_full"
+    }
+  }
+}

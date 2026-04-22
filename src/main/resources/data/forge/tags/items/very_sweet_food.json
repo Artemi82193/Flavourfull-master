@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:honey_bottle",
+    "flavourfull:sweet_berry_pie",
+    "flavourfull:sweet_stuffed_pumpkin",
+    "minecraft:sweet_berries"
+  ]
+}

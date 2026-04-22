@@ -1,0 +1,8 @@
+{
+  "parent": "flavourfull:custom/pickles_plant_2",
+  "textures": {
+    "all": "flavourfull:blocks/pickles_too",
+    "particle": "flavourfull:blocks/pickles_too",
+    "1": "flavourfull:blocks/pickles_too"
+  }
+}

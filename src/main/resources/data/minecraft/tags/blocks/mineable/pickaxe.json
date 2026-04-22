@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    "flavourfull:caramel_block",
+    "flavourfull:caramel_stairs",
+    "flavourfull:caramel_block_slab",
+    "flavourfull:caramel_bricks",
+    "flavourfull:caramel_bricks_slab",
+    "flavourfull:caramel_bricks_stairs",
+    "flavourfull:crystallized_caramel_block",
+    "flavourfull:crystallized_caramel_block_slab",
+    "flavourfull:crystallized_caramel_block_stairs",
+    "flavourfull:crystallized_caramel_bricks",
+    "flavourfull:crystallized_caramel_bricks_slab",
+    "flavourfull:crystallized_caramel_bricks_stairs",
+    "flavourfull:highslate",
+    "flavourfull:polished_hightslate",
+    "flavourfull:polished_highslate_bricks",
+    "flavourfull:polished_highslate_bricks_slab",
+    "flavourfull:polished_highslate_bricks_stairs",
+    "flavourfull:polished_highslate_bricks_wall",
+    "flavourfull:stove",
+    "flavourfull:block_of_salt",
+    "flavourfull:salt_ore"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "group": "rowan_stairs",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  2",
+    " 45",
+    "678"
+  ],
+  "key": {
+    "2": {
+      "item": "flavourfull:rowan_planks"
+    },
+    "4": {
+      "item": "flavourfull:rowan_planks"
+    },
+    "5": {
+      "item": "flavourfull:rowan_planks"
+    },
+    "6": {
+      "item": "flavourfull:rowan_planks"
+    },
+    "7": {
+      "item": "flavourfull:rowan_planks"
+    },
+    "8": {
+      "item": "flavourfull:rowan_planks"
+    }
+  },
+  "result": {
+    "item": "flavourfull:rowan_stairs",
+    "count": 4
+  }
+}

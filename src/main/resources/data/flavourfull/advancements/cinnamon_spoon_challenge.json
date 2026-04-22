@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "flavourfull:cinnamon"
+    },
+    "title": {
+      "translate": "advancements.cinnamon_spoon_challenge.title"
+    },
+    "description": {
+      "translate": "advancements.cinnamon_spoon_challenge.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "cinnamon_spoon_challenge": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "flavourfull:striped_tree"
+}

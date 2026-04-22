@@ -1,0 +1,8 @@
+{
+  "parent": "flavourfull:custom/rice_cake_bited2",
+  "textures": {
+    "all": "flavourfull:blocks/texture",
+    "particle": "flavourfull:blocks/texture",
+    "0": "flavourfull:blocks/texture"
+  }
+}

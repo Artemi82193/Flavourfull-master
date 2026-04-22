@@ -1,0 +1,19 @@
+{
+  "group": "onion_rings",
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "flavourfull:onion"
+    },
+    {
+      "item": "flavourfull:iron_knife"
+    },
+    {
+      "item": "flavourfull:salt"
+    }
+  ],
+  "result": {
+    "item": "flavourfull:onion_rings",
+    "count": 3
+  }
+}

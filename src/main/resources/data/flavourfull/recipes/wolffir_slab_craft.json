@@ -1,0 +1,22 @@
+{
+  "group": "wolffir_slab",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012"
+  ],
+  "key": {
+    "0": {
+      "item": "flavourfull:wolffir_planks"
+    },
+    "1": {
+      "item": "flavourfull:wolffir_planks"
+    },
+    "2": {
+      "item": "flavourfull:wolffir_planks"
+    }
+  },
+  "result": {
+    "item": "flavourfull:wolffir_slab",
+    "count": 6
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "flavourfull:frozen_grass"
+    },
+    "title": {
+      "translate": "advancements.winter_is_coming.title"
+    },
+    "description": {
+      "translate": "advancements.winter_is_coming.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "winter_is_coming": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "flavourfull:man_behind_the_laughter"
+}

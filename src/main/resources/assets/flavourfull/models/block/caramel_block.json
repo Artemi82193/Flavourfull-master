@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "flavourfull:blocks/block_caramel",
+    "up": "flavourfull:blocks/block_caramel",
+    "north": "flavourfull:blocks/block_caramel",
+    "east": "flavourfull:blocks/block_caramel",
+    "south": "flavourfull:blocks/block_caramel",
+    "west": "flavourfull:blocks/block_caramel",
+    "particle": "flavourfull:blocks/block_caramel"
+  }
+}

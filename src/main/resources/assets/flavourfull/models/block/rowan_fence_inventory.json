@@ -1,0 +1,7 @@
+{
+  "parent": "block/fence_inventory",
+  "textures": {
+    "texture": "flavourfull:blocks/rovan_planks",
+    "particle": "flavourfull:blocks/rovan_planks"
+  }
+}

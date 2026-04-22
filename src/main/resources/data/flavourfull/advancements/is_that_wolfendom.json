@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "flavourfull:wolffir_sapling"
+    },
+    "title": {
+      "translate": "advancements.is_that_wolfendom.title"
+    },
+    "description": {
+      "translate": "advancements.is_that_wolfendom.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "is_that_wolfendom": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "flavourfull:man_behind_the_laughter"
+}

@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "flavourfull:peccatum_carduus"
+    },
+    "title": {
+      "translate": "advancements.souls_to_save.title"
+    },
+    "description": {
+      "translate": "advancements.souls_to_save.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "souls_to_save": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "flavourfull:man_behind_the_laughter"
+}

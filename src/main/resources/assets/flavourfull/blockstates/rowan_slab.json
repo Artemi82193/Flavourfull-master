@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "flavourfull:block/rowan_slab"
+    },
+    "type=top": {
+      "model": "flavourfull:block/rowan_slab_top"
+    },
+    "type=double": {
+      "model": "flavourfull:block/rowan_slab_full"
+    }
+  }
+}

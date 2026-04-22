@@ -1,0 +1,22 @@
+{
+  "group": "caramel_slab",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012"
+  ],
+  "key": {
+    "0": {
+      "item": "flavourfull:crystallized_caramel_block"
+    },
+    "1": {
+      "item": "flavourfull:crystallized_caramel_block"
+    },
+    "2": {
+      "item": "flavourfull:crystallized_caramel_block"
+    }
+  },
+  "result": {
+    "item": "flavourfull:crystallized_caramel_block_slab",
+    "count": 6
+  }
+}

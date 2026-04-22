@@ -1,0 +1,19 @@
+{
+  "group": "herbal_spices",
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "forge:herbs"
+    },
+    {
+      "tag": "forge:herbs"
+    },
+    {
+      "tag": "forge:herbs"
+    }
+  ],
+  "result": {
+    "item": "flavourfull:herbal_spices",
+    "count": 2
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "flavourfull:cinnamon_sapling"
+    },
+    "title": {
+      "translate": "advancements.striped_tree.title"
+    },
+    "description": {
+      "translate": "advancements.striped_tree.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "striped_tree": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "flavourfull:man_behind_the_laughter"
+}

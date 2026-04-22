@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "flavourfull:dry_mud"
+  },
+  "result": "flavourfull:cut_dry_mud_bricks"
+}

@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "flavourfull:block/pickling_tub"
+    },
+    "facing=east": {
+      "model": "flavourfull:block/pickling_tub",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "flavourfull:block/pickling_tub",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "flavourfull:block/pickling_tub",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "flavourfull:block/pickling_tub",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "flavourfull:block/pickling_tub",
+      "x": 90
+    }
+  }
+}

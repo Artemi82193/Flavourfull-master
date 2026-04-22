@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:pumpkin_seeds",
+    "flavourfull:tomato_seeds",
+    "minecraft:beetroot_seeds",
+    "flavourfull:corn_seeds",
+    "minecraft:wheat_seeds",
+    "flavourfull:onion",
+    "flavourfull:cucumber_seeds",
+    "flavourfull:cabbage_leaf",
+    "flavourfull:spicy_pepper_seeds",
+    "flavourfull:cabbage_seeds",
+    "minecraft:dried_kelp",
+    "minecraft:melon_seeds"
+  ]
+}

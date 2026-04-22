@@ -1,0 +1,7 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "flavourfull:blocks/cilly3",
+    "particle": "flavourfull:blocks/cilly3"
+  }
+}

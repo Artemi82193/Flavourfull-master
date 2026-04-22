@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "bottom": "flavourfull:blocks/block_caramel_carved",
+    "top": "flavourfull:blocks/block_caramel_carved",
+    "side": "flavourfull:blocks/block_caramel_carved"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "group": "cabbage_leaf",
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "flavourfull:cabbage_stage_4"
+    }
+  ],
+  "result": {
+    "item": "flavourfull:cabbage_leaf",
+    "count": 6
+  }
+}

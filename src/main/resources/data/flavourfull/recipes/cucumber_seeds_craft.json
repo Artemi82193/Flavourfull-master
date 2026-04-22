@@ -1,0 +1,13 @@
+{
+  "group": "cucumber_seeds",
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "flavourfull:cucumber"
+    }
+  ],
+  "result": {
+    "item": "flavourfull:cucumber_seeds",
+    "count": 2
+  }
+}

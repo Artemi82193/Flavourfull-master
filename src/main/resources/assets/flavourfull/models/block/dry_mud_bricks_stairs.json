@@ -1,0 +1,8 @@
+{
+  "parent": "block/stairs",
+  "textures": {
+    "bottom": "flavourfull:blocks/mud_bricks",
+    "top": "flavourfull:blocks/mud_bricks",
+    "side": "flavourfull:blocks/mud_bricks"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "block/door_top",
+  "textures": {
+    "bottom": "flavourfull:blocks/door_wolffir_lower",
+    "top": "flavourfull:blocks/door_wolffir_upper"
+  }
+}

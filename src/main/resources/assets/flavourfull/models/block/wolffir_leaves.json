@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "flavourfull:blocks/leaves_wolffir",
+    "particle": "flavourfull:blocks/leaves_wolffir"
+  }
+}

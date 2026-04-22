@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "flavourfull:iron_pan"
+    },
+    "title": {
+      "translate": "advancements.fry.title"
+    },
+    "description": {
+      "translate": "advancements.fry.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "fry": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "flavourfull:gordon_ramsay"
+}

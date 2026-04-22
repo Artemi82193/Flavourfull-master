@@ -1,0 +1,30 @@
+{
+  "group": "orange_paper_lantern",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " 1 ",
+    "345",
+    " 7 "
+  ],
+  "key": {
+    "1": {
+      "tag": "minecraft:wooden_slabs"
+    },
+    "3": {
+      "item": "minecraft:paper"
+    },
+    "4": {
+      "item": "minecraft:orange_candle"
+    },
+    "5": {
+      "item": "minecraft:paper"
+    },
+    "7": {
+      "tag": "minecraft:wooden_slabs"
+    }
+  },
+  "result": {
+    "item": "flavourfull:orange_paper_lantern",
+    "count": 3
+  }
+}

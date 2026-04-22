@@ -1,0 +1,9 @@
+{
+  "parent": "flavourfull:custom/farmland",
+  "textures": {
+    "all": "flavourfull:blocks/soul_sand_farmland_side",
+    "particle": "flavourfull:blocks/soul_sand_farmland_side",
+    "0": "flavourfull:blocks/soul_sand_farmland_side",
+    "1": "flavourfull:blocks/soul_sand_farmland_top"
+  }
+}

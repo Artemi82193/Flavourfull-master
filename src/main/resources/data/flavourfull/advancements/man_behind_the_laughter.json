@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "item": "flavourfull:iron_knife"
+    },
+    "title": {
+      "translate": "advancements.man_behind_the_laughter.title"
+    },
+    "description": {
+      "translate": "advancements.man_behind_the_laughter.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "man_behind_the_laughter": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "flavourfull:iron_knife"
+            ],
+            "count": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "flavourfull:flavourfull_adv"
+}

@@ -1,0 +1,26 @@
+{
+  "group": "caramel_bricks",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "01",
+    "23"
+  ],
+  "key": {
+    "0": {
+      "item": "flavourfull:caramel"
+    },
+    "1": {
+      "item": "flavourfull:caramel"
+    },
+    "2": {
+      "item": "flavourfull:caramel"
+    },
+    "3": {
+      "item": "flavourfull:caramel"
+    }
+  },
+  "result": {
+    "item": "flavourfull:caramel_block",
+    "count": 4
+  }
+}

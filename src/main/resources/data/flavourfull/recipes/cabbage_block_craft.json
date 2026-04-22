@@ -1,0 +1,26 @@
+{
+  "group": "cabbage_block",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "01",
+    "23"
+  ],
+  "key": {
+    "0": {
+      "item": "flavourfull:cabbage_stage_4"
+    },
+    "1": {
+      "item": "flavourfull:cabbage_stage_4"
+    },
+    "2": {
+      "item": "flavourfull:cabbage_stage_4"
+    },
+    "3": {
+      "item": "flavourfull:cabbage_stage_4"
+    }
+  },
+  "result": {
+    "item": "flavourfull:cabbage_block",
+    "count": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "group": "vegetable_salad",
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "tag": "flavourfull:tomatoes"
+    },
+    {
+      "item": "flavourfull:cucumber"
+    },
+    {
+      "item": "flavourfull:cabbage_leaf"
+    }
+  ],
+  "result": {
+    "item": "flavourfull:vegetable_salad",
+    "count": 1
+  }
+}

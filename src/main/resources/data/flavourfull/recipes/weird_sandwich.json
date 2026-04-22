@@ -1,0 +1,25 @@
+{
+  "group": "weird_sandwich",
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "flavourfull:yellow_tomato"
+    },
+    {
+      "item": "flavourfull:obsidian_tears_bottle"
+    },
+    {
+      "item": "minecraft:cooked_beef"
+    },
+    {
+      "item": "minecraft:chorus_fruit"
+    },
+    {
+      "item": "flavourfull:soul_bread"
+    }
+  ],
+  "result": {
+    "item": "flavourfull:weird_sandwich",
+    "count": 1
+  }
+}

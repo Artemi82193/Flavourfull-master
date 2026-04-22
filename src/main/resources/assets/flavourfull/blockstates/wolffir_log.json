@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "flavourfull:block/wolffir_log",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "flavourfull:block/wolffir_log"
+    },
+    "axis=z": {
+      "model": "flavourfull:block/wolffir_log",
+      "x": 90
+    }
+  }
+}

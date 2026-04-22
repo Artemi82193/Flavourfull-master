@@ -1,0 +1,31 @@
+{
+  "group": "tropical_sushi",
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "flavourfull:rice"
+    },
+    {
+      "item": "minecraft:dried_kelp"
+    },
+    {
+      "item": "flavourfull:rice"
+    },
+    {
+      "item": "flavourfull:rice"
+    },
+    {
+      "item": "flavourfull:rice"
+    },
+    {
+      "item": "flavourfull:rice"
+    },
+    {
+      "item": "minecraft:tropical_fish"
+    }
+  ],
+  "result": {
+    "item": "flavourfull:tropical_fish_sushi",
+    "count": 3
+  }
+}

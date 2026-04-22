@@ -1,0 +1,22 @@
+{
+  "group": "mojito",
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "flavourfull:mint"
+    },
+    {
+      "item": "flavourfull:cucumber"
+    },
+    {
+      "item": "minecraft:ice"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    }
+  ],
+  "result": {
+    "item": "flavourfull:mojito",
+    "count": 1
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "block/crop",
+  "textures": {
+    "crop": "flavourfull:blocks/2-4",
+    "particle": "flavourfull:blocks/2-4"
+  }
+}

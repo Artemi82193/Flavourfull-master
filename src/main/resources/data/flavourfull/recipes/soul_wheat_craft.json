@@ -1,0 +1,16 @@
+{
+  "group": "soul_wheat",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0"
+  ],
+  "key": {
+    "0": {
+      "item": "flavourfull:soul_hay_bale"
+    }
+  },
+  "result": {
+    "item": "flavourfull:soul_wheat",
+    "count": 9
+  }
+}

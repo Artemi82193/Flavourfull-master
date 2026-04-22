@@ -1,0 +1,34 @@
+{
+  "stove_cooking": {
+    "category": "block",
+    "subtitle": "subtitles.stove_cooking",
+    "sounds": [
+      {
+        "name": "flavourfull:cooking",
+        "stream": false
+      }
+    ]
+  },
+  "ice_crack": {
+    "category": "neutral",
+    "subtitle": "subtitles.ice_crack",
+    "sounds": [
+      {
+        "name": "flavourfull:2308f48c097f34d",
+        "stream": false
+      },
+      {
+        "name": "flavourfull:3455",
+        "stream": false
+      },
+      {
+        "name": "flavourfull:crack4",
+        "stream": false
+      },
+      {
+        "name": "flavourfull:crakc4",
+        "stream": false
+      }
+    ]
+  }
+}

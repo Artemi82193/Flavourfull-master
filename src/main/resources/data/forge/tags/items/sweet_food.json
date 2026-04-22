@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:glow_berries",
+    "flavourfull:caramel",
+    "minecraft:melon_slice",
+    "flavourfull:melted_caramel",
+    "flavourfull:cranberry_jam",
+    "flavourfull:sweet_jelly_slug",
+    "flavourfull:blueberry",
+    "flavourfull:cranberry_mousse"
+  ]
+}

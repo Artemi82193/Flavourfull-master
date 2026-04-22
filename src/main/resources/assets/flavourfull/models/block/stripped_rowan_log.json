@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "flavourfull:blocks/stripped_rovan_log_top",
+    "up": "flavourfull:blocks/stripped_rovan_log_top",
+    "north": "flavourfull:blocks/stripped_rovan_log",
+    "east": "flavourfull:blocks/stripped_rovan_log",
+    "south": "flavourfull:blocks/stripped_rovan_log",
+    "west": "flavourfull:blocks/stripped_rovan_log",
+    "particle": "flavourfull:blocks/stripped_rovan_log_top"
+  }
+}

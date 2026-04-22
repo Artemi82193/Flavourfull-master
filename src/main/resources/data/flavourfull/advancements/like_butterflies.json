@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "flavourfull:golden_corn"
+    },
+    "title": {
+      "translate": "advancements.like_butterflies.title"
+    },
+    "description": {
+      "translate": "advancements.like_butterflies.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "like_butterflies": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "flavourfull:kinda_corny"
+}

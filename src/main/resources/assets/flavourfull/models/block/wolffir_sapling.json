@@ -1,0 +1,7 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "flavourfull:blocks/wolffir_sap",
+    "particle": "flavourfull:blocks/wolffir_sap"
+  }
+}

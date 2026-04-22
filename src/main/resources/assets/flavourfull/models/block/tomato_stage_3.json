@@ -1,0 +1,7 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "flavourfull:blocks/tomato_stage03",
+    "particle": "flavourfull:blocks/tomato_stage03"
+  }
+}

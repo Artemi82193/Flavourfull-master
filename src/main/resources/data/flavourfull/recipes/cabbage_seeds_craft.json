@@ -1,0 +1,19 @@
+{
+  "group": "cabbage_seeds",
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "flavourfull:cabbage_leaf"
+    },
+    {
+      "item": "flavourfull:cabbage_leaf"
+    },
+    {
+      "item": "flavourfull:iron_knife"
+    }
+  ],
+  "result": {
+    "item": "flavourfull:cabbage_seeds",
+    "count": 1
+  }
+}

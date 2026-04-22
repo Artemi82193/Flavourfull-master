@@ -1,0 +1,42 @@
+{
+  "group": "soul_hay_bay",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "flavourfull:soul_wheat"
+    },
+    "1": {
+      "item": "flavourfull:soul_wheat"
+    },
+    "2": {
+      "item": "flavourfull:soul_wheat"
+    },
+    "3": {
+      "item": "flavourfull:soul_wheat"
+    },
+    "4": {
+      "item": "flavourfull:soul_wheat"
+    },
+    "5": {
+      "item": "flavourfull:soul_wheat"
+    },
+    "6": {
+      "item": "flavourfull:soul_wheat"
+    },
+    "7": {
+      "item": "flavourfull:soul_wheat"
+    },
+    "8": {
+      "item": "flavourfull:soul_wheat"
+    }
+  },
+  "result": {
+    "item": "flavourfull:soul_hay_bale",
+    "count": 1
+  }
+}

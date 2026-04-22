@@ -1,0 +1,26 @@
+{
+  "group": "polished_highslate_bricks",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "01",
+    "23"
+  ],
+  "key": {
+    "0": {
+      "item": "flavourfull:polished_hightslate"
+    },
+    "1": {
+      "item": "flavourfull:polished_hightslate"
+    },
+    "2": {
+      "item": "flavourfull:polished_hightslate"
+    },
+    "3": {
+      "item": "flavourfull:polished_hightslate"
+    }
+  },
+  "result": {
+    "item": "flavourfull:polished_highslate_bricks",
+    "count": 4
+  }
+}

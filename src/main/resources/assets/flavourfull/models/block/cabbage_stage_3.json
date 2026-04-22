@@ -1,0 +1,10 @@
+{
+  "parent": "flavourfull:custom/cabbage-small",
+  "textures": {
+    "all": "flavourfull:blocks/cabbage_plant",
+    "particle": "flavourfull:blocks/cabbage_plant",
+    "0": "flavourfull:blocks/cabbage_small",
+    "1": "flavourfull:blocks/cabbage_small_top",
+    "2": "flavourfull:blocks/cabbage_small_leaves"
+  }
+}

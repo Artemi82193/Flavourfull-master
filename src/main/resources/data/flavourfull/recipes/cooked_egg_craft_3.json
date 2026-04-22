@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "experience": 3,
+  "cookingtime": 600,
+  "ingredient": {
+    "item": "minecraft:egg"
+  },
+  "result": {
+    "item": "flavourfull:cooked_egg"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "group": "stripped_cinnamon_wood",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "01",
+    "23"
+  ],
+  "key": {
+    "0": {
+      "item": "flavourfull:stripped_cinnamon_log"
+    },
+    "1": {
+      "item": "flavourfull:stripped_cinnamon_log"
+    },
+    "2": {
+      "item": "flavourfull:stripped_cinnamon_log"
+    },
+    "3": {
+      "item": "flavourfull:stripped_cinnamon_log"
+    }
+  },
+  "result": {
+    "item": "flavourfull:stripped_cinnamon_wood",
+    "count": 3
+  }
+}

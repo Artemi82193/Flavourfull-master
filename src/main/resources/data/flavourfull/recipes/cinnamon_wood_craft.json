@@ -1,0 +1,26 @@
+{
+  "group": "cinnamon_wood",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "01",
+    "23"
+  ],
+  "key": {
+    "0": {
+      "item": "flavourfull:cinnamon_log"
+    },
+    "1": {
+      "item": "flavourfull:cinnamon_log"
+    },
+    "2": {
+      "item": "flavourfull:cinnamon_log"
+    },
+    "3": {
+      "item": "flavourfull:cinnamon_log"
+    }
+  },
+  "result": {
+    "item": "flavourfull:cinnamon_wood",
+    "count": 3
+  }
+}

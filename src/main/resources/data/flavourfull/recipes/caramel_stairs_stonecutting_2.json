@@ -1,0 +1,9 @@
+{
+  "group": "caramel_stairs",
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "flavourfull:caramel_bricks"
+  },
+  "result": "flavourfull:caramel_bricks_stairs"
+}

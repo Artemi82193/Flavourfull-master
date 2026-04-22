@@ -1,0 +1,30 @@
+package com.newherobrine.flavourfull.procedures;
+
+import net.minecraft.core.BlockPos;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.sounds.SoundEvent;
+import net.minecraft.sounds.SoundSource;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraftforge.registries.ForgeRegistries;
+
+public class TubThisGUIIsOpenedProcedure {
+   public static void execute(LevelAccessor world, double x, double y, double z) {
+      if (world instanceof Level _level) {
+         if (!_level.isClientSide()) {
+            _level.playSound(
+               null,
+               new BlockPos((int)x, (int)y, (int)z),
+               (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("block.barrel.open")),
+               SoundSource.BLOCKS,
+               1.0F,
+               1.0F
+            );
+         } else {
+            _level.playLocalSound(
+               x, y, z, (SoundEvent)ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("block.barrel.open")), SoundSource.BLOCKS, 1.0F, 1.0F, false
+            );
+         }
+      }
+   }
+}

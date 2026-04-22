@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "flavourfull:blocks/log_wolffir_top",
+    "up": "flavourfull:blocks/log_wolffir_top",
+    "north": "flavourfull:blocks/log_wolffir_2",
+    "east": "flavourfull:blocks/log_wolffir_1",
+    "south": "flavourfull:blocks/log_wolffir_2",
+    "west": "flavourfull:blocks/log_wolffir_1",
+    "particle": "flavourfull:blocks/log_wolffir_top"
+  }
+}

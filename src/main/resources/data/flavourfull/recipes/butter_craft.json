@@ -1,0 +1,22 @@
+{
+  "group": "butter",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012"
+  ],
+  "key": {
+    "0": {
+      "item": "flavourfull:milk_bottle"
+    },
+    "1": {
+      "item": "flavourfull:milk_bottle"
+    },
+    "2": {
+      "item": "flavourfull:milk_bottle"
+    }
+  },
+  "result": {
+    "item": "flavourfull:butter",
+    "count": 1
+  }
+}

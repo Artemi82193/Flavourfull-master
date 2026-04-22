@@ -1,0 +1,33 @@
+{
+  "group": "wolffir_door",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "01",
+    "23",
+    "45"
+  ],
+  "key": {
+    "0": {
+      "item": "flavourfull:wolffir_planks"
+    },
+    "1": {
+      "item": "flavourfull:wolffir_planks"
+    },
+    "2": {
+      "item": "flavourfull:wolffir_planks"
+    },
+    "3": {
+      "item": "flavourfull:wolffir_planks"
+    },
+    "4": {
+      "item": "flavourfull:wolffir_planks"
+    },
+    "5": {
+      "item": "flavourfull:wolffir_planks"
+    }
+  },
+  "result": {
+    "item": "flavourfull:wolffir_door",
+    "count": 3
+  }
+}

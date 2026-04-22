@@ -1,0 +1,22 @@
+{
+  "group": "rowan_slab",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012"
+  ],
+  "key": {
+    "0": {
+      "item": "flavourfull:rowan_planks"
+    },
+    "1": {
+      "item": "flavourfull:rowan_planks"
+    },
+    "2": {
+      "item": "flavourfull:rowan_planks"
+    }
+  },
+  "result": {
+    "item": "flavourfull:rowan_slab",
+    "count": 6
+  }
+}

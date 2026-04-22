@@ -1,0 +1,7 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "flavourfull:blocks/sinful_thistle_stage2",
+    "particle": "flavourfull:blocks/sinful_thistle_stage2"
+  }
+}

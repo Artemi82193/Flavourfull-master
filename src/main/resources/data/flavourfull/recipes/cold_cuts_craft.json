@@ -1,0 +1,28 @@
+{
+  "group": "cold_cuts",
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "flavourfull:herbal_spices"
+    },
+    {
+      "tag": "forge:raw_meat"
+    },
+    {
+      "tag": "forge:raw_meat"
+    },
+    {
+      "tag": "forge:raw_meat"
+    },
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "item": "flavourfull:iron_knife"
+    }
+  ],
+  "result": {
+    "item": "flavourfull:cold_cuts",
+    "count": 1
+  }
+}

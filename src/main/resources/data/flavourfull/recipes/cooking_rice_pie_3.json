@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "experience": 1,
+  "cookingtime": 600,
+  "ingredient": {
+    "item": "flavourfull:raw_rice_pie"
+  },
+  "result": {
+    "item": "flavourfull:rice_pie_full"
+  }
+}

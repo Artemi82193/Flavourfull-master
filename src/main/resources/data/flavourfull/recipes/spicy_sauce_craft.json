@@ -1,0 +1,22 @@
+{
+  "group": "spicy_sauce",
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "item": "flavourfull:spicy_pepper"
+    },
+    {
+      "item": "flavourfull:spicy_pepper"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "result": {
+    "item": "flavourfull:spicy_sauce",
+    "count": 1
+  }
+}

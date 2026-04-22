@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "item": "flavourfull:soul_bread"
+    },
+    "title": {
+      "translate": "advancements.heat_that_hatred.title"
+    },
+    "description": {
+      "translate": "advancements.heat_that_hatred.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "heat_that_hatred": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "flavourfull:soul_bread"
+          ]
+        }
+      }
+    }
+  },
+  "parent": "flavourfull:souls_to_save"
+}

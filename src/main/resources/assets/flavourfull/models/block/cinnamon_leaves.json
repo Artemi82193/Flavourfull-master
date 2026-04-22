@@ -1,0 +1,7 @@
+{
+  "parent": "block/leaves",
+  "textures": {
+    "all": "flavourfull:blocks/cinnamon_leaves",
+    "particle": "flavourfull:blocks/cinnamon_leaves"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "flavourfull:block/crystallized_caramel_block_slab"
+    },
+    "type=top": {
+      "model": "flavourfull:block/crystallized_caramel_block_slab_top"
+    },
+    "type=double": {
+      "model": "flavourfull:block/crystallized_caramel_block_slab_full"
+    }
+  }
+}

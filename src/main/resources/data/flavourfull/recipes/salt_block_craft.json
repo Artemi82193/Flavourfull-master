@@ -1,0 +1,42 @@
+{
+  "group": "salt_block",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "flavourfull:salt"
+    },
+    "1": {
+      "item": "flavourfull:salt"
+    },
+    "2": {
+      "item": "flavourfull:salt"
+    },
+    "3": {
+      "item": "flavourfull:salt"
+    },
+    "4": {
+      "item": "flavourfull:salt"
+    },
+    "5": {
+      "item": "flavourfull:salt"
+    },
+    "6": {
+      "item": "flavourfull:salt"
+    },
+    "7": {
+      "item": "flavourfull:salt"
+    },
+    "8": {
+      "item": "flavourfull:salt"
+    }
+  },
+  "result": {
+    "item": "flavourfull:block_of_salt",
+    "count": 1
+  }
+}

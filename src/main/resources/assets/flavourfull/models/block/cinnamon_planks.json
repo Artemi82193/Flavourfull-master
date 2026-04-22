@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "flavourfull:blocks/cinnamon_planks",
+    "up": "flavourfull:blocks/cinnamon_planks",
+    "north": "flavourfull:blocks/cinnamon_planks",
+    "east": "flavourfull:blocks/cinnamon_planks",
+    "south": "flavourfull:blocks/cinnamon_planks",
+    "west": "flavourfull:blocks/cinnamon_planks",
+    "particle": "flavourfull:blocks/cinnamon_planks"
+  }
+}

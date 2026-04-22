@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "flavourfull:block/carved_cabbage"
+    },
+    "facing=east": {
+      "model": "flavourfull:block/carved_cabbage",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "flavourfull:block/carved_cabbage",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "flavourfull:block/carved_cabbage",
+      "y": 270
+    }
+  }
+}

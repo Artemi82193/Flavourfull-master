@@ -1,0 +1,33 @@
+{
+  "group": "dry_mud_bricks_stairs",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  2",
+    " 45",
+    "678"
+  ],
+  "key": {
+    "2": {
+      "item": "flavourfull:dry_mud_bricks"
+    },
+    "4": {
+      "item": "flavourfull:dry_mud_bricks"
+    },
+    "5": {
+      "item": "flavourfull:dry_mud_bricks"
+    },
+    "6": {
+      "item": "flavourfull:dry_mud_bricks"
+    },
+    "7": {
+      "item": "flavourfull:dry_mud_bricks"
+    },
+    "8": {
+      "item": "flavourfull:dry_mud_bricks"
+    }
+  },
+  "result": {
+    "item": "flavourfull:dry_mud_bricks_stairs",
+    "count": 4
+  }
+}

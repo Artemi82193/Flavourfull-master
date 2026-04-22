@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "flavourfull:barkless_cinnamon_log",
+    "flavourfull:scratched_wolffir_log",
+    "flavourfull:stripped_wolffir_log",
+    "flavourfull:cinnamon_wood",
+    "flavourfull:cinnamon_log",
+    "flavourfull:wolffir_log",
+    "flavourfull:stripped_cinnamon_log",
+    "flavourfull:rowan_wood",
+    "flavourfull:stripped_rowan_log",
+    "flavourfull:barkless_cinnamon_wood",
+    "flavourfull:wolffir_wood",
+    "flavourfull:rowan_log",
+    "flavourfull:stripped_wolffir_wood",
+    "flavourfull:stripped_cinnamon_wood",
+    "flavourfull:stripped_rowan_wood"
+  ]
+}

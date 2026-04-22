@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "flavourfull:pickle"
+    },
+    "title": {
+      "translate": "advancements.morty_look.title"
+    },
+    "description": {
+      "translate": "advancements.morty_look.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "morty_look": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "flavourfull:man_behind_the_laughter"
+}

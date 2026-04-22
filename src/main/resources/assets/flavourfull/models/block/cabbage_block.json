@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "flavourfull:blocks/cabbage_top_block",
+    "up": "flavourfull:blocks/cabbage_top_block",
+    "north": "flavourfull:blocks/cabbage_side_block",
+    "east": "flavourfull:blocks/cabbage_side_block",
+    "south": "flavourfull:blocks/cabbage_side_block",
+    "west": "flavourfull:blocks/cabbage_side_block",
+    "particle": "flavourfull:blocks/cabbage_top_block"
+  }
+}

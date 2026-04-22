@@ -1,0 +1,26 @@
+{
+  "group": "wolffir_wood",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "01",
+    "23"
+  ],
+  "key": {
+    "0": {
+      "item": "flavourfull:wolffir_log"
+    },
+    "1": {
+      "item": "flavourfull:wolffir_log"
+    },
+    "2": {
+      "item": "flavourfull:wolffir_log"
+    },
+    "3": {
+      "item": "flavourfull:wolffir_log"
+    }
+  },
+  "result": {
+    "item": "flavourfull:wolffir_wood",
+    "count": 3
+  }
+}

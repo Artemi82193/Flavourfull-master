@@ -1,0 +1,16 @@
+{
+  "group": "rowan_button",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0"
+  ],
+  "key": {
+    "0": {
+      "item": "flavourfull:rowan_planks"
+    }
+  },
+  "result": {
+    "item": "flavourfull:rowan_button",
+    "count": 1
+  }
+}

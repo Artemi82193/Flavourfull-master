@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "flavourfull:blocks/salt_ore",
+    "up": "flavourfull:blocks/salt_ore",
+    "north": "flavourfull:blocks/salt_ore",
+    "east": "flavourfull:blocks/salt_ore",
+    "south": "flavourfull:blocks/salt_ore",
+    "west": "flavourfull:blocks/salt_ore",
+    "particle": "flavourfull:blocks/salt_ore"
+  }
+}

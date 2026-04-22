@@ -1,0 +1,13 @@
+{
+  "group": "tomato_seeds",
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "flavourfull:tomatoes"
+    }
+  ],
+  "result": {
+    "item": "flavourfull:tomato_seeds",
+    "count": 2
+  }
+}

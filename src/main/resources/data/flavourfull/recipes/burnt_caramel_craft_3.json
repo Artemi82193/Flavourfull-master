@@ -1,0 +1,12 @@
+{
+  "group": "burnt_caramel",
+  "type": "minecraft:campfire_cooking",
+  "experience": 0,
+  "cookingtime": 600,
+  "ingredient": {
+    "item": "flavourfull:caramel"
+  },
+  "result": {
+    "item": "flavourfull:burnt_caramel"
+  }
+}

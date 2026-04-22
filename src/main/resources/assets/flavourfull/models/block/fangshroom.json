@@ -1,0 +1,7 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "flavourfull:blocks/fangshroom",
+    "particle": "flavourfull:blocks/fangshroom"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/slab_top",
+  "textures": {
+    "bottom": "flavourfull:blocks/block_caramel",
+    "top": "flavourfull:blocks/block_caramel",
+    "side": "flavourfull:blocks/block_caramel"
+  }
+}

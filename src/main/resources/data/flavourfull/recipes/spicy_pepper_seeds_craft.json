@@ -1,0 +1,13 @@
+{
+  "group": "spicy_pepper_seeds",
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "flavourfull:spicy_pepper"
+    }
+  ],
+  "result": {
+    "item": "flavourfull:spicy_pepper_seeds",
+    "count": 2
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "flavourfull:crystallized_caramel_block"
+  },
+  "result": "flavourfull:crystallized_caramel_bricks_stairs"
+}

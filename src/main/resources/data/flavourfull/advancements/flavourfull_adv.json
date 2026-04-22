@@ -1,0 +1,23 @@
+{
+  "display": {
+    "background": "flavourfull:textures/apple_log.png",
+    "icon": {
+      "item": "flavourfull:corn"
+    },
+    "title": {
+      "translate": "advancements.flavourfull_adv.title"
+    },
+    "description": {
+      "translate": "advancements.flavourfull_adv.descr"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "flavourfull_adv": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:glow_berries",
+    "flavourfull:cranberry",
+    "minecraft:melon_slice",
+    "flavourfull:pumpkin_slice",
+    "flavourfull:blueberry",
+    "minecraft:sweet_berries",
+    "minecraft:apple"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "group": "onigiri",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    " 4 "
+  ],
+  "key": {
+    "0": {
+      "item": "flavourfull:rice"
+    },
+    "1": {
+      "tag": "flavourfull:herbs"
+    },
+    "2": {
+      "item": "flavourfull:rice"
+    },
+    "4": {
+      "item": "minecraft:dried_kelp"
+    }
+  },
+  "result": {
+    "item": "flavourfull:onigiri",
+    "count": 2
+  }
+}

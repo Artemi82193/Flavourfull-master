@@ -1,0 +1,19 @@
+{
+  "group": "pumpkin_slice",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "01"
+  ],
+  "key": {
+    "0": {
+      "item": "flavourfull:iron_knife"
+    },
+    "1": {
+      "item": "minecraft:pumpkin"
+    }
+  },
+  "result": {
+    "item": "flavourfull:pumpkin_slice",
+    "count": 4
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "flavourfull:stove"
+    },
+    "title": {
+      "translate": "advancements.gordon_ramsay.title"
+    },
+    "description": {
+      "translate": "advancements.gordon_ramsay.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "gordon_ramsay": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "flavourfull:flavourfull_adv"
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "flavourfull:blocks/cabbage_plant",
+    "particle": "flavourfull:blocks/cabbage_plant"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/inner_stairs",
+  "textures": {
+    "bottom": "flavourfull:blocks/realm_bricks",
+    "top": "flavourfull:blocks/realm_bricks",
+    "side": "flavourfull:blocks/realm_bricks"
+  }
+}

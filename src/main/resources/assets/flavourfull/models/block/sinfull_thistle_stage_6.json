@@ -1,0 +1,7 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "flavourfull:blocks/culted_peccatum_zizania",
+    "particle": "flavourfull:blocks/culted_peccatum_zizania"
+  }
+}

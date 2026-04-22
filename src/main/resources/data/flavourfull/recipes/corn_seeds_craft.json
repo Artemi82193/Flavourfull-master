@@ -1,0 +1,13 @@
+{
+  "group": "corn_seeds",
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "flavourfull:corn"
+    }
+  ],
+  "result": {
+    "item": "flavourfull:corn_seeds",
+    "count": 2
+  }
+}

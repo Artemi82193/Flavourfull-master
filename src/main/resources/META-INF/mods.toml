@@ -1,0 +1,32 @@
+modLoader="javafml"
+loaderVersion="[37,)"
+license="MIT License"
+
+[[mods]]
+modId="flavourfull"
+version="1.4.1"
+displayName="Flavourfull"
+credits="Thanks for downloading! Enjoy new stuff!"
+displayURL="https://www.curseforge.com/minecraft/mc-mods/fluffys-farming?__cf_chl_jschl_tk__=qkXcoZ8MeNFn04yyiVFCOCcXhuBFCRH4.pm6M3TO1oE-1640896084-0-gaNycGzNDRE"
+logoFile="logo.png"
+authors="woofyboo"
+description='''
+Explore and Eat!
+'''
+
+[[dependencies.flavourfull]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.17.1]"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.flavourfull]]
+    modId="forge"
+    mandatory=true
+    versionRange="[37.1.1]"
+    ordering="NONE"
+    side="BOTH"
+
+
+

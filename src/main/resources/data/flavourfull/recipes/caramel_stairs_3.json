@@ -1,0 +1,33 @@
+{
+  "group": "caramel_stairs",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0  ",
+    "34 ",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "flavourfull:caramel_bricks"
+    },
+    "3": {
+      "item": "flavourfull:caramel_bricks"
+    },
+    "4": {
+      "item": "flavourfull:caramel_bricks"
+    },
+    "6": {
+      "item": "flavourfull:caramel_bricks"
+    },
+    "7": {
+      "item": "flavourfull:caramel_bricks"
+    },
+    "8": {
+      "item": "flavourfull:caramel_bricks"
+    }
+  },
+  "result": {
+    "item": "flavourfull:caramel_bricks_stairs",
+    "count": 4
+  }
+}

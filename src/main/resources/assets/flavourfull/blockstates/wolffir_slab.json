@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "flavourfull:block/wolffir_slab"
+    },
+    "type=top": {
+      "model": "flavourfull:block/wolffir_slab_top"
+    },
+    "type=double": {
+      "model": "flavourfull:block/wolffir_slab_full"
+    }
+  }
+}

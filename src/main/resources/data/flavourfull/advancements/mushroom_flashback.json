@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "flavourfull:fangshroom"
+    },
+    "title": {
+      "translate": "advancements.mushroom_flashback.title"
+    },
+    "description": {
+      "translate": "advancements.mushroom_flashback.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "mushroom_flashback": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "flavourfull:is_that_wolfendom"
+}

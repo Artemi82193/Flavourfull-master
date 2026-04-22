@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=upper": {
+      "model": "flavourfull:block/wild_carrot"
+    },
+    "half=lower": {
+      "model": "flavourfull:block/wild_carrot_bottom"
+    }
+  }
+}

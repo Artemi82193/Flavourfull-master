@@ -1,0 +1,26 @@
+{
+  "group": "polished_highslate",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "01",
+    "23"
+  ],
+  "key": {
+    "0": {
+      "item": "flavourfull:highslate"
+    },
+    "1": {
+      "item": "flavourfull:highslate"
+    },
+    "2": {
+      "item": "flavourfull:highslate"
+    },
+    "3": {
+      "item": "flavourfull:highslate"
+    }
+  },
+  "result": {
+    "item": "flavourfull:polished_hightslate",
+    "count": 4
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "flavourfull:blocks/stove_bottom",
+    "up": "flavourfull:blocks/stove_top",
+    "north": "flavourfull:blocks/stove_front",
+    "east": "flavourfull:blocks/stove_side",
+    "south": "flavourfull:blocks/stove_side",
+    "west": "flavourfull:blocks/stove_side",
+    "particle": "flavourfull:blocks/stove_bottom"
+  }
+}

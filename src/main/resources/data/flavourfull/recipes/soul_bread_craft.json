@@ -1,0 +1,22 @@
+{
+  "group": "soul_bread",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012"
+  ],
+  "key": {
+    "0": {
+      "item": "flavourfull:soul_wheat"
+    },
+    "1": {
+      "item": "flavourfull:soul_wheat"
+    },
+    "2": {
+      "item": "flavourfull:soul_wheat"
+    }
+  },
+  "result": {
+    "item": "flavourfull:soul_bread",
+    "count": 1
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "block/door_bottom_rh",
+  "textures": {
+    "bottom": "flavourfull:blocks/rovan_door_bottom",
+    "top": "flavourfull:blocks/rovan_door_top"
+  }
+}

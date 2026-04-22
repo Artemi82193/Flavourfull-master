@@ -1,0 +1,31 @@
+{
+  "group": "salmon_sushi",
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "flavourfull:rice"
+    },
+    {
+      "item": "minecraft:dried_kelp"
+    },
+    {
+      "item": "flavourfull:rice"
+    },
+    {
+      "item": "flavourfull:rice"
+    },
+    {
+      "item": "flavourfull:rice"
+    },
+    {
+      "item": "flavourfull:rice"
+    },
+    {
+      "item": "minecraft:salmon"
+    }
+  ],
+  "result": {
+    "item": "flavourfull:salmon_sushi",
+    "count": 3
+  }
+}

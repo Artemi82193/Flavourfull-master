@@ -1,0 +1,22 @@
+{
+  "group": "milk_bucket",
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:bucket"
+    },
+    {
+      "item": "flavourfull:milk_bottle"
+    },
+    {
+      "item": "flavourfull:milk_bottle"
+    },
+    {
+      "item": "flavourfull:milk_bottle"
+    }
+  ],
+  "result": {
+    "item": "minecraft:milk_bucket",
+    "count": 1
+  }
+}

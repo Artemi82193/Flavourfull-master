@@ -1,0 +1,22 @@
+{
+  "group": "cranberry_mousse",
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "flavourfull:cranberry_jam"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "flavourfull:mint"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    }
+  ],
+  "result": {
+    "item": "flavourfull:cranberry_mousse",
+    "count": 1
+  }
+}

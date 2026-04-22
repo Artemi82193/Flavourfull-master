@@ -1,0 +1,16 @@
+{
+  "group": "carry",
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "flavourfull:carved_cabbage"
+    },
+    {
+      "item": "minecraft:torch"
+    }
+  ],
+  "result": {
+    "item": "flavourfull:carry_of_lantern",
+    "count": 1
+  }
+}

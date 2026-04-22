@@ -1,0 +1,22 @@
+{
+  "group": "fruit_salad",
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "forge:fruit"
+    },
+    {
+      "tag": "forge:fruit"
+    },
+    {
+      "tag": "forge:fruit"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "item": "flavourfull:fruit_salad",
+    "count": 1
+  }
+}

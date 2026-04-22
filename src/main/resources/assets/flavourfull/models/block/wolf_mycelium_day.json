@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "flavourfull:blocks/wolf_mycelium_day",
+    "up": "flavourfull:blocks/wolf_mycelium_day",
+    "north": "flavourfull:blocks/wolf_mycelium_day",
+    "east": "flavourfull:blocks/wolf_mycelium_day",
+    "south": "flavourfull:blocks/wolf_mycelium_day",
+    "west": "flavourfull:blocks/wolf_mycelium_day",
+    "particle": "flavourfull:blocks/wolf_mycelium_day"
+  }
+}

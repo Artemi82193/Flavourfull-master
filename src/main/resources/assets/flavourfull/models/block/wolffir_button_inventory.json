@@ -1,0 +1,6 @@
+{
+  "parent": "block/button_inventory",
+  "textures": {
+    "texture": "flavourfull:blocks/planks_wolffir"
+  }
+}

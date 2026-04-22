@@ -1,0 +1,16 @@
+{
+  "group": "cinnamon_button",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0"
+  ],
+  "key": {
+    "0": {
+      "item": "flavourfull:cinnamon_planks"
+    }
+  },
+  "result": {
+    "item": "flavourfull:cinnamon_button",
+    "count": 1
+  }
+}

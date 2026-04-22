@@ -1,0 +1,16 @@
+{
+  "group": "salt",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0"
+  ],
+  "key": {
+    "0": {
+      "item": "flavourfull:block_of_salt"
+    }
+  },
+  "result": {
+    "item": "flavourfull:salt",
+    "count": 9
+  }
+}

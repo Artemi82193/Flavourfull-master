@@ -1,0 +1,12 @@
+{
+  "group": "burnt_caramel",
+  "type": "minecraft:smelting",
+  "experience": 0,
+  "cookingtime": 200,
+  "ingredient": {
+    "item": "flavourfull:caramel"
+  },
+  "result": {
+    "item": "flavourfull:burnt_caramel"
+  }
+}

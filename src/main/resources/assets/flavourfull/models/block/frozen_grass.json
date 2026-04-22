@@ -1,0 +1,7 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "flavourfull:blocks/frozen_grass",
+    "particle": "flavourfull:blocks/frozen_grass"
+  }
+}

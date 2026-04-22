@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "flavourfull:blocks/realm_bricks",
+    "up": "flavourfull:blocks/realm_bricks",
+    "north": "flavourfull:blocks/realm_bricks",
+    "east": "flavourfull:blocks/realm_bricks",
+    "south": "flavourfull:blocks/realm_bricks",
+    "west": "flavourfull:blocks/realm_bricks",
+    "particle": "flavourfull:blocks/realm_bricks"
+  }
+}

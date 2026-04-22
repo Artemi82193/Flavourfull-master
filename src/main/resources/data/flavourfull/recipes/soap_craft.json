@@ -1,0 +1,26 @@
+{
+  "group": "soap",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "01",
+    "23"
+  ],
+  "key": {
+    "0": {
+      "item": "flavourfull:soapy_root"
+    },
+    "1": {
+      "item": "flavourfull:soapy_root"
+    },
+    "2": {
+      "item": "flavourfull:soapy_root"
+    },
+    "3": {
+      "item": "flavourfull:soapy_root"
+    }
+  },
+  "result": {
+    "item": "flavourfull:soap",
+    "count": 1
+  }
+}

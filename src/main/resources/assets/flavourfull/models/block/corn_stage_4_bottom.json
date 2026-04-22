@@ -1,0 +1,7 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "flavourfull:blocks/corn_bottom_4-6",
+    "particle": "flavourfull:blocks/corn_bottom_4-6"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "flavourfull:blocks/fully_stripped_cinnamon_log_top",
+    "up": "flavourfull:blocks/fully_stripped_cinnamon_log_top",
+    "north": "flavourfull:blocks/fully_stripped_cinnamon_log_side",
+    "east": "flavourfull:blocks/fully_stripped_cinnamon_log_side",
+    "south": "flavourfull:blocks/fully_stripped_cinnamon_log_side",
+    "west": "flavourfull:blocks/fully_stripped_cinnamon_log_side",
+    "particle": "flavourfull:blocks/fully_stripped_cinnamon_log_top"
+  }
+}

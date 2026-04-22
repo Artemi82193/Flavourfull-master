@@ -1,0 +1,12 @@
+{
+  "group": "burnt_caramel",
+  "type": "minecraft:smoking",
+  "experience": 0,
+  "cookingtime": 100,
+  "ingredient": {
+    "item": "flavourfull:caramel"
+  },
+  "result": {
+    "item": "flavourfull:burnt_caramel"
+  }
+}

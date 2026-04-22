@@ -1,0 +1,31 @@
+{
+  "group": "stuffed_sweet_pumpkin",
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "flavourfull:iron_knife"
+    },
+    {
+      "item": "flavourfull:blueberry"
+    },
+    {
+      "item": "minecraft:pumpkin"
+    },
+    {
+      "item": "minecraft:sweet_berries"
+    },
+    {
+      "item": "minecraft:glow_berries"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "item": "flavourfull:pickled_melon"
+    }
+  ],
+  "result": {
+    "item": "flavourfull:sweet_stuffed_pumpkin",
+    "count": 1
+  }
+}

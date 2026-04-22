@@ -1,0 +1,9 @@
+{
+  "parent": "flavourfull:custom/layer",
+  "textures": {
+    "all": "flavourfull:blocks/sopa_top",
+    "particle": "flavourfull:blocks/sopa_top",
+    "0": "flavourfull:blocks/sopa_top",
+    "missing": "flavourfull:blocks/sopa_top"
+  }
+}

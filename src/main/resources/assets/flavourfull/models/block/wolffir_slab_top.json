@@ -1,0 +1,8 @@
+{
+  "parent": "block/slab_top",
+  "textures": {
+    "bottom": "flavourfull:blocks/planks_wolffir",
+    "top": "flavourfull:blocks/planks_wolffir",
+    "side": "flavourfull:blocks/planks_wolffir"
+  }
+}

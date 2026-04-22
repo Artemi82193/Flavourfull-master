@@ -1,0 +1,16 @@
+{
+  "group": "light_blue_dye",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0"
+  ],
+  "key": {
+    "0": {
+      "item": "flavourfull:snowclears"
+    }
+  },
+  "result": {
+    "item": "minecraft:light_blue_dye",
+    "count": 1
+  }
+}

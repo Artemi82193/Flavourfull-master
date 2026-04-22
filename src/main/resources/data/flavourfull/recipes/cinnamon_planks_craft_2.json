@@ -1,0 +1,16 @@
+{
+  "group": "cinnamon_planks",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0"
+  ],
+  "key": {
+    "0": {
+      "item": "flavourfull:cinnamon_wood"
+    }
+  },
+  "result": {
+    "item": "flavourfull:cinnamon_planks",
+    "count": 4
+  }
+}

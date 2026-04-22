@@ -1,0 +1,7 @@
+{
+  "parent": "block/template_orientable_trapdoor_top",
+  "textures": {
+    "texture": "flavourfull:blocks/cinnamon_trapdoor",
+    "particle": "flavourfull:blocks/cinnamon_trapdoor"
+  }
+}

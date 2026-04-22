@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "flavourfull:iron_pot"
+    },
+    "title": {
+      "translate": "advancements.boil.title"
+    },
+    "description": {
+      "translate": "advancements.boil.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "boil": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "flavourfull:gordon_ramsay"
+}

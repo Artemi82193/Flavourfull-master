@@ -1,0 +1,16 @@
+{
+  "group": "wand",
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "flavourfull:iron_knife"
+    },
+    {
+      "item": "minecraft:stick"
+    }
+  ],
+  "result": {
+    "item": "flavourfull:soap_stick",
+    "count": 1
+  }
+}
